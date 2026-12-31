@@ -1,0 +1,13 @@
+{
+  "checked": "2026-12-31",
+  "note": "CodePen has no official way to read views, so these are read by hand about once a month.",
+  "profile": "https://codepen.io/AstroMash",
+  "pens": [
+    { "name": "Animated Card Transitions", "url": "https://codepen.io/AstroMash/pen/qBvJQBV", "views": 1619, "hearts": 10 },
+    { "name": "Animated Gradient Border", "url": "https://codepen.io/AstroMash/pen/Rweaymd", "views": 830, "hearts": 6 },
+    { "name": "oklch + hue rotated background", "url": "https://codepen.io/AstroMash/pen/ogjpBoV", "views": 177, "hearts": 5 },
+    { "name": "Music Player UI", "url": "https://codepen.io/AstroMash/pen/eYXBbYz", "views": 148, "hearts": 1 },
+    { "name": "Basic Portfolio Page", "url": "https://codepen.io/AstroMash/pen/EoVpbw", "views": 139, "hearts": 2 },
+    { "name": "GSAP / FLIP: Card Grid", "url": "https://codepen.io/AstroMash/pen/OJqBMrO", "views": 29, "hearts": 2 }
+  ]
+}

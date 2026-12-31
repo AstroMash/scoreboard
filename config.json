@@ -1,0 +1,23 @@
+{
+  "github": "AstroMash",
+  "robotRepo": "scoreboard",
+  "npm": "astromash",
+  "rubygems": "popshift",
+  "greasyfork": 1449331,
+  "sites": [
+    { "name": "Hueligan", "url": "https://hueligan.shultz.app", "expect": "Hueligan" },
+    { "name": "Blendalism", "url": "https://hueligan.shultz.app/blendalism/", "expect": "Blendalism" },
+    { "name": "Dotify", "url": "https://dotify.shultz.app", "expect": "Dotify" },
+    { "name": "OCRA", "url": "https://astromash.github.io/ocra/", "expect": "<title" },
+    { "name": "Tunnelcake", "url": "https://astromash.github.io/Tunnelcake/", "expect": "Tunnelcake" },
+    { "name": "accidentallyclever.com", "url": "https://accidentallyclever.com", "expect": "<title" },
+    { "name": "shultz.dev", "url": "https://shultz.dev", "expect": "Shultz" }
+  ],
+  "projects": {
+    "npm:hueligan": "whicker",
+    "npm:blendalism": "huetopia",
+    "rubygems:popfolio": "popfolio",
+    "greasyfork:546076": "codepen-md",
+    "greasyfork:546128": "slidebar"
+  }
+}

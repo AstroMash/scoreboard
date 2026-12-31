@@ -1,0 +1,33 @@
+name: Daily check
+
+on:
+  schedule:
+    - cron: '17 10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: daily
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: node collect.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NOTIFY: 'yes'
+      # Saved even when the notices fail, so the numbers never wait on them.
+      # The daily save also keeps GitHub from switching this off after 60 quiet days.
+      - if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Numbers for $(date -u +%F)"
+          git push
